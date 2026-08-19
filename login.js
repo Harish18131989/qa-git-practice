@@ -15,7 +15,15 @@ function validateUsername(username) {
         console.log("Username is valid");
     }
 }
+function validatePassword(password) {
 
+    if (password === "") {
+        console.log("Password is required");
+    } else {
+        console.log("Password is valid");
+    }
+}
+validatePassword("admin123");
 login("admin", "admin123");
 
 validateUsername("admin");
