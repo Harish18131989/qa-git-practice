@@ -7,4 +7,4 @@ function login(username, password) {
     }
 }
 
-login("admin", "admin123");
+login("admin", "wrongpassword");
