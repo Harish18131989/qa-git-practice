@@ -7,4 +7,15 @@ function login(username, password) {
     }
 }
 
-login("admin", "wrongpassword");
+function validateUsername(username) {
+
+    if (username === "") {
+        console.log("Username is required");
+    } else {
+        console.log("Username is valid");
+    }
+}
+
+login("admin", "admin123");
+
+validateUsername("admin");
